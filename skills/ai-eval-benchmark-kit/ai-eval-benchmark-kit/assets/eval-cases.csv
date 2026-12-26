@@ -1,0 +1,5 @@
+case_id,input_task,required_keyword,max_words
+E-01,"Summarize SQL lock risk",CONCURRENTLY,120
+E-02,"Review API 404 payload",status,100
+E-03,"Audit Docker root user",USER,120
+E-04,"Draft crisp PR summary",Testing,150

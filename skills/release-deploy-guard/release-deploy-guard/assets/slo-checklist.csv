@@ -1,0 +1,6 @@
+check_id,category,requirement,target,owner_role
+SLO-01,Availability,Health endpoint returns HTTP 200,100%,On-Call
+SLO-02,Latency,Home page p95 response time,<= 800ms,Backend
+SLO-03,Errors,Console and 5xx errors in smoke test,0,QA
+SLO-04,Security,HTTPS certificate valid and unexpired,>= 14 days,DevOps
+SLO-05,Rollback,Previous revision verified ready for rollback,Yes,Release Lead

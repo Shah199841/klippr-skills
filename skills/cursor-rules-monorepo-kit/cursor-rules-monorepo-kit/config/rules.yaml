@@ -1,0 +1,10 @@
+monorepo:
+  package_manager: pnpm
+  workspaces:
+    - path: apps/web
+      rules:
+        - "Never import directly from apps/api internals."
+        - "Run pnpm --filter web typecheck before finishing."
+    - path: packages/ui
+      rules:
+        - "Keep components stateless and accessible (WCAG 2.2 AA)."

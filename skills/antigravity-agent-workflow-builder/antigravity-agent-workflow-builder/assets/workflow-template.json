@@ -1,0 +1,8 @@
+{
+  "workflow": "parallel-feature-ship",
+  "stages": [
+    { "name": "research", "mode": "parallel", "roles": ["Codebase Mapper", "Risk Reviewer"] },
+    { "name": "implement", "mode": "isolated-ownership", "roles": ["UI Builder", "Rules Hardener"] },
+    { "name": "verify", "mode": "sequential", "roles": ["Live QA Verifier"] }
+  ]
+}

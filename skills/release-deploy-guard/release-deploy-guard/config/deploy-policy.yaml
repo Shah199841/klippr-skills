@@ -1,0 +1,12 @@
+version: 1
+policy: release-deploy-guard
+environments:
+  production:
+    require_clean_git: true
+    max_error_rate_percent: 1.0
+    max_p95_latency_ms: 800
+    healthcheck_retries: 3
+    rollback_on_failure: true
+notifications:
+  channel: "#deployments"
+  on_failure_only: false

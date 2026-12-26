@@ -1,4 +1,4 @@
-# Klippr — Open AI Agent Skills (SKILL.md)
+﻿# Klippr — Open AI Agent Skills (SKILL.md)
 
 Public mirror of the open-source AI agent skills hosted at **[klippr.in](https://klippr.in/?utm_source=github&utm_medium=readme)** — inspect every `SKILL.md` and helper script before downloading or running it.
 

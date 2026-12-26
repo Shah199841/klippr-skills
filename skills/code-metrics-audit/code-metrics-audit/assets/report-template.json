@@ -1,0 +1,10 @@
+{
+  "skill": "code-metrics-audit",
+  "version": "1.0.0",
+  "summary": {
+    "files_scanned": 0,
+    "high_severity": 0,
+    "medium_severity": 0
+  },
+  "hotspots": []
+}

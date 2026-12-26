@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": ["document_type", "summary", "action_items"],
+  "properties": {
+    "document_type": { "type": "string", "enum": ["invoice", "meeting_note", "support_ticket", "other"] },
+    "summary": { "type": "string", "maxLength": 300 },
+    "action_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["task", "owner"],
+        "properties": {
+          "task": { "type": "string" },
+          "owner": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

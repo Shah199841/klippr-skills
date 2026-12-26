@@ -1,0 +1,14 @@
+[database]
+engine = "postgresql"
+target_version = "16"
+
+[memory]
+# Starting ratios for dedicated DB instances
+shared_buffers_ratio = 0.25
+effective_cache_size_ratio = 0.75
+maintenance_work_mem = "256MB"
+
+[safety]
+lock_timeout = "3s"
+statement_timeout = "30s"
+require_concurrent_indexes = true

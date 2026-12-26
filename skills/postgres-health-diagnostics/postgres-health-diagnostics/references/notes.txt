@@ -1,0 +1,8 @@
+PostgreSQL Triage Runbook Notes
+=================================
+
+1. Always run read-only pg_stat_* queries first before changing parameters.
+2. Never run CREATE INDEX without CONCURRENTLY on busy production tables.
+3. Always set SET lock_timeout = '3s'; before any DDL migration.
+4. Capture baseline EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) before and after tuning.
+5. Verify connection pool limits (PgBouncer / RDS Proxy) before raising max_connections.

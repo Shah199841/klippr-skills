@@ -1,0 +1,7 @@
+{
+  "timeoutMs": 30000,
+  "retriesCI": 2,
+  "trace": "on-first-retry",
+  "screenshot": "only-on-failure",
+  "projects": ["chromium", "mobile-chrome"]
+}

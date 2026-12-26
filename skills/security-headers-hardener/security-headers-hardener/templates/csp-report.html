@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSP Violation Listener</title>
+</head>
+<body>
+  <p>Open DevTools Console to inspect any Content-Security-Policy violations reported during testing.</p>
+  <script>
+    document.addEventListener('securitypolicyviolation', (e) => {
+      console.warn('CSP Violation:', e.violatedDirective, e.blockedURI);
+    });
+  </script>
+</body>
+</html>

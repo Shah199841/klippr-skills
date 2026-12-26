@@ -1,0 +1,10 @@
+alerts:
+  - name: PodCrashLooping
+    condition: restarts_in_10m >= 3
+    severity: critical
+  - name: PodOOMKilled
+    condition: exit_code == 137
+    severity: high
+  - name: HighMemoryUtilization
+    condition: memory_usage_percent >= 85
+    severity: warning

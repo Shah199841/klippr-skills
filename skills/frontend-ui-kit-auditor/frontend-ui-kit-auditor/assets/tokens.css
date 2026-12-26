@@ -1,0 +1,35 @@
+:root {
+  --klp-bg: #ffffff;
+  --klp-surface: #fffaf5;
+  --klp-border: #e2e8f0;
+  --klp-text: #0f172a;
+  --klp-text-muted: #475569;
+  --klp-accent: #c2410c;
+  --klp-accent-hover: #9a3412;
+  --klp-radius: 12px;
+}
+
+.klp-card {
+  background: var(--klp-bg);
+  border: 1px solid var(--klp-border);
+  border-radius: var(--klp-radius);
+  padding: 20px;
+  color: var(--klp-text);
+  max-width: 420px;
+}
+
+.klp-title { margin: 0 0 8px; font-size: 18px; }
+.klp-summary { margin: 0 0 16px; color: var(--klp-text-muted); font-size: 14px; }
+
+.klp-btn {
+  background: var(--klp-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.klp-btn:hover { background: var(--klp-accent-hover); }
+.klp-btn:focus-visible { outline: 2px solid var(--klp-accent); outline-offset: 2px; }
