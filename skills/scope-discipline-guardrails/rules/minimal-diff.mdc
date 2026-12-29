@@ -1,0 +1,11 @@
+---
+description: Enforce surgical, minimal-diff edits and prevent unrelated refactors
+alwaysApply: true
+---
+
+# Minimal Diff Rule
+
+- Edit only files strictly necessary for the current request.
+- Preserve existing naming, formatting, and error-handling conventions.
+- Do not add new dependencies when the standard library or an existing helper works.
+- Flag unrelated bugs in your summary instead of silently patching them inside the same diff.

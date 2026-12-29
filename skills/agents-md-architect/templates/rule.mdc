@@ -1,0 +1,11 @@
+---
+description: <Short rule summary>
+globs: ["src/api/**/*.ts"]
+alwaysApply: false
+---
+
+# <Area> Rules
+
+- <Concrete, verifiable rule #1>
+- <Concrete, verifiable rule #2>
+- Verify changes with: `<exact test command>`

@@ -1,0 +1,12 @@
+---
+description: Prevent React/Next.js waterfalls, oversized client bundles, and CLS regressions
+globs: ["**/*.tsx", "**/*.jsx"]
+alwaysApply: false
+---
+
+# React & Next.js Perf Rule
+
+- Default to Server Components; add `'use client'` only when hooks, browser APIs, or event handlers are required.
+- Use `Promise.all` for independent async fetches.
+- Always set explicit `width` and `height` (or aspect-ratio) on images and media containers.
+- Avoid `useEffect` for derived state that can be computed directly during render.
